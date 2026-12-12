@@ -1,42 +1,33 @@
-# GT Big Data Project
+# Psych Website — GT Big Data Club
 
-## Overview
-A collaborative creation by the GT Big Data team, this project harnesses the power of data analytics and machine learning to provide actionable insights and innovative solutions.
+Frontend for a platform built by the **Georgia Tech Big Data** team to help psychiatrists use data-driven insights. This repo is the public-facing web app: a multi-page React site that explains the product, its features and how it works, and lets visitors get in touch.
 
-## Features
-- **Data Analysis**: Implement advanced data analysis techniques to extract meaningful patterns.
-- **Predictive Modeling**: Utilize machine learning algorithms to predict trends and behaviors.
-- **Interactive Dashboards**: Dynamic dashboards to visualize data in real time.
-- **User Management**: Robust user management to ensure secure access to data.
-- Customize this section based on the actual features of your project.
+## Tech stack
+React 18 · React Router 6 · Chakra UI · Framer Motion · Create React App
 
-## Installation
-To install and run this project locally, follow these steps:
+## Highlights
+- Multi-page routing (Home, Features, Connect) with React Router
+- Reusable component library (navbar, footer, tab cards, log cards) built on Chakra UI
+- Animated sections with Framer Motion
+- Responsive layout and custom typography (Raleway, Open Sans)
 
+## Project structure
+```
+src/
+  components/        # Navbar, Footer, TabCard, LogCard, ...
+  pages/
+    Home_And_About/  # Welcome, OurPurpose, HowItWorks, WhatMakesUsDifferent
+    Features.js
+    Connect.js
+```
+
+## Running locally
 ```bash
-git clone https://github.com/Sarvesh-Sathish/psych_website.git
-cd psych_website
 npm install
+npm start      # http://localhost:3000
 ```
-## Usage
 
-After installation, start the project with:
-```bash
-npm start
-```
-This will launch the project on localhost at the default port, usually 3000.
-## License
+## Team
+Sarvesh Sathish · Arshiya Rahman · Emily Yang · Aryan Shah · Tony Ngari
 
-Distributed under the MIT License. See LICENSE for more information.
-
-## Acknowledgments
-
-Special thanks to our dedicated team members for their contributions and hard work:
-
-- Sarvesh Sathish
-- Arshiya Rahman
-- Emily Yang
-- Aryan Shah
-- Tony Ngari
-
-We would also like to extend our gratitude to all the contributors who have helped shape this project. Your efforts and dedication are greatly appreciated.
+Distributed under the MIT License.
